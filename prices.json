@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T12:28:50.655042+00:00",
+  "checked_at": "2026-12-24T12:38:08.700669+00:00",
   "items": [],
   "sources": [
     {
@@ -23,8 +23,9 @@
     {
       "name": "راندنو · سیم و کابل",
       "url": "https://randeno.com/itemslist/wire-and-cable",
-      "ok": true,
-      "items": 0
+      "ok": false,
+      "items": 0,
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "کابل ایران · لیست همکاری",
